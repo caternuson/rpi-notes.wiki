@@ -1,6 +1,6 @@
 # On the Pi Side
 
-[https://www.raspberrypi.com/documentation/computers/remote-access.html#enable-the-vnc-server-on-the-command-line](RPi DOCS)
+Check out [https://www.raspberrypi.com/documentation/computers/remote-access.html#enable-the-vnc-server-on-the-command-line](RPi Docs Here).
 
 ```
 sudo raspi-config
