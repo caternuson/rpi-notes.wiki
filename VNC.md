@@ -16,4 +16,4 @@ sudo raspi-config
 * Enter pi address
 * Accept new cert
 * Login with pi info
-Should now see Pi Desktop.
+* Should now see Pi Desktop.
