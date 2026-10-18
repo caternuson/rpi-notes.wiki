@@ -8,8 +8,8 @@ sudo raspi-config
 **Interface Options -> VNC -> Enable = YES**
 
 # On the Client Side
-* Use [https://tigervnc.org/](TigerVNC) on Ubuntu.
-* Go to [https://github.com/TigerVNC/tigervnc/releases](github) which then links to [https://sourceforge.net/projects/tigervnc/](sourceforge) for binaries.
+* Use [TigerVNC](https://tigervnc.org/) on Ubuntu.
+* Go to [github](https://github.com/TigerVNC/tigervnc/releases) which then links to [sourceforge](https://sourceforge.net/projects/tigervnc/) for binaries.
 * Download tar ball. (ex: `tigervnc-1.15.0.x86_64.tar.gz`)
 * Look for `vncview` under `usr/bin/`.
 * Run `vncviewer`
