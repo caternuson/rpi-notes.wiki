@@ -26,6 +26,11 @@ sudo smbpasswd -a pi
 ```
 
 ## Restart
+systemd:
+```
+sudo systemctl restart smb
+```
+sys v init:
 ```
 sudo service smbd restart
 ```
